@@ -1,0 +1,9 @@
+{
+  "name": "money-tracker",
+  "version": "2.0.0",
+  "private": true,
+  "description": "ระบบบันทึกรายรับ-รายจ่ายส่วนตัว ออฟไลน์ 100% พร้อมชุดทดสอบสูตรการเงิน",
+  "scripts": {
+    "test": "node --test tests/money-core.test.js"
+  }
+}
